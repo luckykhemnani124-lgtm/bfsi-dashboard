@@ -31,53 +31,53 @@ HDFC Bank,HDFCBANK.NS,Q4FY25,ROE,,
 HDFC Bank,HDFCBANK.NS,Q4FY25,Credit_growth,,
 HDFC Bank,HDFCBANK.NS,Q4FY25,Cost_to_income,,
 HDFC Bank,HDFCBANK.NS,Q4FY25,PB,,
-HDFC Bank,HDFCBANK.NS,Q1FY26,NIM,,
+HDFC Bank,HDFCBANK.NS,Q1FY26,NIM,3.5,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
 HDFC Bank,HDFCBANK.NS,Q1FY26,GNPA,,
 HDFC Bank,HDFCBANK.NS,Q1FY26,NNPA,,
-HDFC Bank,HDFCBANK.NS,Q1FY26,CASA,,
+HDFC Bank,HDFCBANK.NS,Q1FY26,CASA,33.9,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
 HDFC Bank,HDFCBANK.NS,Q1FY26,ROE,,
 HDFC Bank,HDFCBANK.NS,Q1FY26,Credit_growth,,
-HDFC Bank,HDFCBANK.NS,Q1FY26,Cost_to_income,,
+HDFC Bank,HDFCBANK.NS,Q1FY26,Cost_to_income,39.6,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q1FY26,PB,,
-HDFC Bank,HDFCBANK.NS,Q2FY26,NIM,,
-HDFC Bank,HDFCBANK.NS,Q2FY26,GNPA,,
-HDFC Bank,HDFCBANK.NS,Q2FY26,NNPA,,
-HDFC Bank,HDFCBANK.NS,Q2FY26,CASA,,
+HDFC Bank,HDFCBANK.NS,Q2FY26,NIM,3.4,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
+HDFC Bank,HDFCBANK.NS,Q2FY26,GNPA,1.2,"HDFC Q2FY27 presentation p.18 (rounded), p.19 (bps) for Q4FY26-Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q2FY26,NNPA,0.4,"HDFC Q2FY27 presentation p.18 (rounded), p.42 for Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q2FY26,CASA,33.9,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
 HDFC Bank,HDFCBANK.NS,Q2FY26,ROE,,
 HDFC Bank,HDFCBANK.NS,Q2FY26,Credit_growth,,
-HDFC Bank,HDFCBANK.NS,Q2FY26,Cost_to_income,,
+HDFC Bank,HDFCBANK.NS,Q2FY26,Cost_to_income,39.2,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q2FY26,PB,,
-HDFC Bank,HDFCBANK.NS,Q3FY26,NIM,,
-HDFC Bank,HDFCBANK.NS,Q3FY26,GNPA,,
-HDFC Bank,HDFCBANK.NS,Q3FY26,NNPA,,
-HDFC Bank,HDFCBANK.NS,Q3FY26,CASA,,
+HDFC Bank,HDFCBANK.NS,Q3FY26,NIM,3.5,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
+HDFC Bank,HDFCBANK.NS,Q3FY26,GNPA,1.2,"HDFC Q2FY27 presentation p.18 (rounded), p.19 (bps) for Q4FY26-Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q3FY26,NNPA,0.4,"HDFC Q2FY27 presentation p.18 (rounded), p.42 for Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q3FY26,CASA,33.6,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
 HDFC Bank,HDFCBANK.NS,Q3FY26,ROE,,
 HDFC Bank,HDFCBANK.NS,Q3FY26,Credit_growth,,
-HDFC Bank,HDFCBANK.NS,Q3FY26,Cost_to_income,,
+HDFC Bank,HDFCBANK.NS,Q3FY26,Cost_to_income,39.2,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q3FY26,PB,,
-HDFC Bank,HDFCBANK.NS,Q4FY26,NIM,,
-HDFC Bank,HDFCBANK.NS,Q4FY26,GNPA,,
-HDFC Bank,HDFCBANK.NS,Q4FY26,NNPA,,
-HDFC Bank,HDFCBANK.NS,Q4FY26,CASA,,
+HDFC Bank,HDFCBANK.NS,Q4FY26,NIM,3.5,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
+HDFC Bank,HDFCBANK.NS,Q4FY26,GNPA,1.15,"HDFC Q2FY27 presentation p.18 (rounded), p.19 (bps) for Q4FY26-Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q4FY26,NNPA,0.4,"HDFC Q2FY27 presentation p.18 (rounded), p.42 for Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q4FY26,CASA,34.1,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
 HDFC Bank,HDFCBANK.NS,Q4FY26,ROE,,
 HDFC Bank,HDFCBANK.NS,Q4FY26,Credit_growth,,
-HDFC Bank,HDFCBANK.NS,Q4FY26,Cost_to_income,,
+HDFC Bank,HDFCBANK.NS,Q4FY26,Cost_to_income,39.9,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q4FY26,PB,,
-HDFC Bank,HDFCBANK.NS,Q1FY27,NIM,,
-HDFC Bank,HDFCBANK.NS,Q1FY27,GNPA,,
-HDFC Bank,HDFCBANK.NS,Q1FY27,NNPA,,
-HDFC Bank,HDFCBANK.NS,Q1FY27,CASA,,
-HDFC Bank,HDFCBANK.NS,Q1FY27,ROE,,
+HDFC Bank,HDFCBANK.NS,Q1FY27,NIM,3.4,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
+HDFC Bank,HDFCBANK.NS,Q1FY27,GNPA,1.17,"HDFC Q2FY27 presentation p.18 (rounded), p.19 (bps) for Q4FY26-Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q1FY27,NNPA,0.4,"HDFC Q2FY27 presentation p.18 (rounded), p.42 for Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q1FY27,CASA,32.3,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
+HDFC Bank,HDFCBANK.NS,Q1FY27,ROE,13.8,HDFC Q2FY27 presentation p.30 and p.2
 HDFC Bank,HDFCBANK.NS,Q1FY27,Credit_growth,,
-HDFC Bank,HDFCBANK.NS,Q1FY27,Cost_to_income,,
+HDFC Bank,HDFCBANK.NS,Q1FY27,Cost_to_income,39.2,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q1FY27,PB,,
-HDFC Bank,HDFCBANK.NS,Q2FY27,NIM,,
-HDFC Bank,HDFCBANK.NS,Q2FY27,GNPA,,
-HDFC Bank,HDFCBANK.NS,Q2FY27,NNPA,,
-HDFC Bank,HDFCBANK.NS,Q2FY27,CASA,,
-HDFC Bank,HDFCBANK.NS,Q2FY27,ROE,,
-HDFC Bank,HDFCBANK.NS,Q2FY27,Credit_growth,,
-HDFC Bank,HDFCBANK.NS,Q2FY27,Cost_to_income,,
+HDFC Bank,HDFCBANK.NS,Q2FY27,NIM,3.32,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
+HDFC Bank,HDFCBANK.NS,Q2FY27,GNPA,1.11,"HDFC Q2FY27 presentation p.18 (rounded), p.19 (bps) for Q4FY26-Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q2FY27,NNPA,0.37,"HDFC Q2FY27 presentation p.18 (rounded), p.42 for Q2FY27"
+HDFC Bank,HDFCBANK.NS,Q2FY27,CASA,31.6,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
+HDFC Bank,HDFCBANK.NS,Q2FY27,ROE,13.5,HDFC Q2FY27 presentation p.30 and p.2
+HDFC Bank,HDFCBANK.NS,Q2FY27,Credit_growth,16.3,HDFC Q2FY27 presentation p.10: gross advances EOP YoY
+HDFC Bank,HDFCBANK.NS,Q2FY27,Cost_to_income,39.1,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q2FY27,PB,,
 ICICI Bank,ICICIBANK.NS,Q1FY25,NIM,,
 ICICI Bank,ICICIBANK.NS,Q1FY25,GNPA,,
