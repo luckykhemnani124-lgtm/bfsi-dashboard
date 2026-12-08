@@ -3,7 +3,7 @@ HDFC Bank,HDFCBANK.NS,Q1FY25,NIM,3.7,"HDFC Q1FY26 presentation p.14: NIM (IEA), 
 HDFC Bank,HDFCBANK.NS,Q1FY25,GNPA,1.3,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q1FY25,NNPA,0.4,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q1FY25,CASA,36.3,"HDFC Q1FY26 presentation p.10, p.6: (2,673+5,964)/23,791 computed"
-HDFC Bank,HDFCBANK.NS,Q1FY25,ROE,,
+HDFC Bank,HDFCBANK.NS,Q1FY25,ROE,15.0,HDFC Q1FY25 presentation p.2: reported
 HDFC Bank,HDFCBANK.NS,Q1FY25,Credit_growth,,
 HDFC Bank,HDFCBANK.NS,Q1FY25,Cost_to_income,41.0,HDFC Q1FY26 presentation p.17: reported
 HDFC Bank,HDFCBANK.NS,Q1FY25,PB,2.8,"Close Rs 841.9 on 2024-06-28 (yfinance, split-adjusted) / standalone BVPS Rs 301 (HDFC Q2FY27 presentation p.31)"
@@ -11,24 +11,24 @@ HDFC Bank,HDFCBANK.NS,Q2FY25,NIM,3.7,"HDFC Q1FY26 presentation p.14: NIM (IEA), 
 HDFC Bank,HDFCBANK.NS,Q2FY25,GNPA,1.4,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q2FY25,NNPA,0.4,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q2FY25,CASA,35.3,"HDFC Q1FY26 presentation p.10, p.37: (2,754+6,081)/25.0tn computed, +/-0.1"
-HDFC Bank,HDFCBANK.NS,Q2FY25,ROE,,
-HDFC Bank,HDFCBANK.NS,Q2FY25,Credit_growth,,
+HDFC Bank,HDFCBANK.NS,Q2FY25,ROE,14.7,HDFC Q2FY25 presentation p.2: reported
+HDFC Bank,HDFCBANK.NS,Q2FY25,Credit_growth,7.0,HDFC Q2FY25 presentation p.10: gross advances EOP YoY
 HDFC Bank,HDFCBANK.NS,Q2FY25,Cost_to_income,40.6,HDFC Q1FY26 presentation p.17: reported
 HDFC Bank,HDFCBANK.NS,Q2FY25,PB,2.85,"Close Rs 866.0 on 2024-09-30 (yfinance, split-adjusted) / standalone BVPS Rs 304 (HDFC Q2FY27 presentation p.31)"
 HDFC Bank,HDFCBANK.NS,Q3FY25,NIM,3.6,"HDFC Q1FY26 presentation p.14: NIM (IEA), rounded"
 HDFC Bank,HDFCBANK.NS,Q3FY25,GNPA,1.4,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q3FY25,NNPA,0.5,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q3FY25,CASA,34.1,"HDFC Q1FY26 presentation p.10, p.37: (2,671+6,056)/25.6tn computed, +/-0.1"
-HDFC Bank,HDFCBANK.NS,Q3FY25,ROE,,
-HDFC Bank,HDFCBANK.NS,Q3FY25,Credit_growth,,
+HDFC Bank,HDFCBANK.NS,Q3FY25,ROE,14.1,HDFC Q3FY25 presentation p.2: reported
+HDFC Bank,HDFCBANK.NS,Q3FY25,Credit_growth,3.0,HDFC Q3FY25 presentation p.11: gross advances EOP YoY
 HDFC Bank,HDFCBANK.NS,Q3FY25,Cost_to_income,40.6,HDFC Q1FY26 presentation p.17: reported
 HDFC Bank,HDFCBANK.NS,Q3FY25,PB,2.81,"Close Rs 886.4 on 2024-12-31 (yfinance, split-adjusted) / standalone BVPS Rs 316 (HDFC Q2FY27 presentation p.31)"
 HDFC Bank,HDFCBANK.NS,Q4FY25,NIM,3.7,"HDFC Q1FY26 presentation p.14: NIM (IEA), rounded"
 HDFC Bank,HDFCBANK.NS,Q4FY25,GNPA,1.3,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q4FY25,NNPA,0.4,"HDFC Q1FY26 presentation p.18, rounded"
 HDFC Bank,HDFCBANK.NS,Q4FY25,CASA,34.8,"HDFC Q1FY26 presentation p.10, p.6: (3,141+6,305)/27,147 computed"
-HDFC Bank,HDFCBANK.NS,Q4FY25,ROE,,
-HDFC Bank,HDFCBANK.NS,Q4FY25,Credit_growth,,
+HDFC Bank,HDFCBANK.NS,Q4FY25,ROE,14.4,HDFC Q4FY25 presentation p.2: reported
+HDFC Bank,HDFCBANK.NS,Q4FY25,Credit_growth,5.4,HDFC Q4FY25 presentation p.11: gross advances EOP YoY
 HDFC Bank,HDFCBANK.NS,Q4FY25,Cost_to_income,39.8,HDFC Q1FY26 presentation p.17: reported
 HDFC Bank,HDFCBANK.NS,Q4FY25,PB,2.79,"Close Rs 914.1 on 2025-03-28 (yfinance, split-adjusted) / standalone BVPS Rs 328 (HDFC Q2FY27 presentation p.31)"
 HDFC Bank,HDFCBANK.NS,Q1FY26,NIM,3.5,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
@@ -43,16 +43,16 @@ HDFC Bank,HDFCBANK.NS,Q2FY26,NIM,3.4,"HDFC Q2FY27 presentation p.14, p.3: NIM on
 HDFC Bank,HDFCBANK.NS,Q2FY26,GNPA,1.2,"HDFC Q2FY27 presentation p.18 (rounded), p.19 (bps) for Q4FY26-Q2FY27"
 HDFC Bank,HDFCBANK.NS,Q2FY26,NNPA,0.4,"HDFC Q2FY27 presentation p.18 (rounded), p.42 for Q2FY27"
 HDFC Bank,HDFCBANK.NS,Q2FY26,CASA,33.9,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
-HDFC Bank,HDFCBANK.NS,Q2FY26,ROE,,
-HDFC Bank,HDFCBANK.NS,Q2FY26,Credit_growth,,
+HDFC Bank,HDFCBANK.NS,Q2FY26,ROE,14.4,HDFC Q2FY26 presentation p.2: reported
+HDFC Bank,HDFCBANK.NS,Q2FY26,Credit_growth,9.9,"HDFC Q2FY26 presentation p.2, p.10: gross advances EOP YoY"
 HDFC Bank,HDFCBANK.NS,Q2FY26,Cost_to_income,39.2,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q2FY26,PB,2.8,"Close Rs 951.0 on 2025-09-30 (yfinance, split-adjusted) / standalone BVPS Rs 340 (HDFC Q2FY27 presentation p.31)"
 HDFC Bank,HDFCBANK.NS,Q3FY26,NIM,3.5,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
 HDFC Bank,HDFCBANK.NS,Q3FY26,GNPA,1.2,"HDFC Q2FY27 presentation p.18 (rounded), p.19 (bps) for Q4FY26-Q2FY27"
 HDFC Bank,HDFCBANK.NS,Q3FY26,NNPA,0.4,"HDFC Q2FY27 presentation p.18 (rounded), p.42 for Q2FY27"
 HDFC Bank,HDFCBANK.NS,Q3FY26,CASA,33.6,HDFC Q2FY27 presentation p.9 and p.7: computed (CA+SA)/EOP deposits; bank shows rounded 34/34/34/34/32/32
-HDFC Bank,HDFCBANK.NS,Q3FY26,ROE,,
-HDFC Bank,HDFCBANK.NS,Q3FY26,Credit_growth,,
+HDFC Bank,HDFCBANK.NS,Q3FY26,ROE,13.9,HDFC Q3FY26 presentation p.2: reported
+HDFC Bank,HDFCBANK.NS,Q3FY26,Credit_growth,11.9,"HDFC Q3FY26 presentation p.2, p.10: gross advances EOP YoY"
 HDFC Bank,HDFCBANK.NS,Q3FY26,Cost_to_income,39.2,HDFC Q2FY27 presentation p.17: reported; Q1FY26 excludes transaction gains
 HDFC Bank,HDFCBANK.NS,Q3FY26,PB,2.81,"Close Rs 991.2 on 2025-12-31 (yfinance, split-adjusted) / standalone BVPS Rs 353 (HDFC Q2FY27 presentation p.31)"
 HDFC Bank,HDFCBANK.NS,Q4FY26,NIM,3.5,"HDFC Q2FY27 presentation p.14, p.3: NIM on interest-earning assets (standalone)"
