@@ -319,86 +319,86 @@ Axis Bank,AXISBANK.NS,Q2FY27,ROE,13.3,"Axis Q2FY27 investor presentation, Standa
 Axis Bank,AXISBANK.NS,Q2FY27,Credit_growth,23.0,"Axis Q2FY27 investor presentation, Balance Sheet: Net Advances 1,373,727 vs 1,116,703 cr, computed"
 Axis Bank,AXISBANK.NS,Q2FY27,Cost_to_income,49.4,"Axis Q2FY27 investor presentation, Financial Performance: Opex 10,819 / Operating revenue 21,902 cr, computed"
 Axis Bank,AXISBANK.NS,Q2FY27,PB,1.74,"Close Rs 1226.0 on 2026-09-30 (yfinance) / standalone BVPS Rs 703 (Axis Q2FY27 investor presentation, Key Ratios)"
-SBI,SBIN.NS,Q1FY25,NIM,,
-SBI,SBIN.NS,Q1FY25,GNPA,,
-SBI,SBIN.NS,Q1FY25,NNPA,,
-SBI,SBIN.NS,Q1FY25,CASA,,
-SBI,SBIN.NS,Q1FY25,ROE,,
-SBI,SBIN.NS,Q1FY25,Credit_growth,,
-SBI,SBIN.NS,Q1FY25,Cost_to_income,,
-SBI,SBIN.NS,Q1FY25,PB,,
-SBI,SBIN.NS,Q2FY25,NIM,,
-SBI,SBIN.NS,Q2FY25,GNPA,,
-SBI,SBIN.NS,Q2FY25,NNPA,,
-SBI,SBIN.NS,Q2FY25,CASA,,
+SBI,SBIN.NS,Q1FY25,NIM,3.22,"SBI Q1FY25 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q1FY25,GNPA,2.21,"SBI Q1FY25 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q1FY25,NNPA,0.57,"SBI Q1FY25 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q1FY25,CASA,40.7,"SBI Q1FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q1FY25 quarter end (domestic)"
+SBI,SBIN.NS,Q1FY25,ROE,20.98,"SBI Q1FY25 analyst presentation, Financial Performance slide: ROE (annualised), quarter as printed"
+SBI,SBIN.NS,Q1FY25,Credit_growth,15.4,"SBI Q1FY25 analyst presentation, Balance Sheet slide: Gross Advances 3,812,087 vs 3,303,731 cr, computed"
+SBI,SBIN.NS,Q1FY25,Cost_to_income,49.42,"SBI Q1FY25 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q1FY25,PB,1.91,"Close Rs 849.0 on 2024-06-28 (yfinance) / derived standalone BVPS Rs 445.5 ((Capital 892 + Reserves 396,496 cr) / 892 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q2FY25,NIM,3.14,"SBI Q2FY25 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q2FY25,GNPA,2.13,"SBI Q2FY25 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q2FY25,NNPA,0.53,"SBI Q2FY25 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q2FY25,CASA,40.03,"SBI Q2FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q2FY25 quarter end (domestic)"
 SBI,SBIN.NS,Q2FY25,ROE,,
-SBI,SBIN.NS,Q2FY25,Credit_growth,,
-SBI,SBIN.NS,Q2FY25,Cost_to_income,,
-SBI,SBIN.NS,Q2FY25,PB,,
-SBI,SBIN.NS,Q3FY25,NIM,,
-SBI,SBIN.NS,Q3FY25,GNPA,,
-SBI,SBIN.NS,Q3FY25,NNPA,,
-SBI,SBIN.NS,Q3FY25,CASA,,
+SBI,SBIN.NS,Q2FY25,Credit_growth,14.9,"SBI Q2FY25 analyst presentation, Balance Sheet slide: Gross Advances 3,920,719 vs 3,411,252 cr, computed"
+SBI,SBIN.NS,Q2FY25,Cost_to_income,48.51,"SBI Q2FY25 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q2FY25,PB,1.68,"Close Rs 787.9 on 2024-09-30 (yfinance) / derived standalone BVPS Rs 470.4 ((Capital 892 + Reserves 418,667 cr) / 892 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q3FY25,NIM,3.01,"SBI Q3FY25 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q3FY25,GNPA,2.07,"SBI Q3FY25 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q3FY25,NNPA,0.53,"SBI Q3FY25 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q3FY25,CASA,39.2,"SBI Q3FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q3FY25 quarter end (domestic)"
 SBI,SBIN.NS,Q3FY25,ROE,,
-SBI,SBIN.NS,Q3FY25,Credit_growth,,
-SBI,SBIN.NS,Q3FY25,Cost_to_income,,
-SBI,SBIN.NS,Q3FY25,PB,,
-SBI,SBIN.NS,Q4FY25,NIM,,
-SBI,SBIN.NS,Q4FY25,GNPA,,
-SBI,SBIN.NS,Q4FY25,NNPA,,
-SBI,SBIN.NS,Q4FY25,CASA,,
+SBI,SBIN.NS,Q3FY25,Credit_growth,13.5,"SBI Q3FY25 analyst presentation, Balance Sheet slide: Gross Advances 4,067,752 vs 3,584,252 cr, computed"
+SBI,SBIN.NS,Q3FY25,Cost_to_income,55.13,"SBI Q3FY25 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q3FY25,PB,1.63,"Close Rs 795.0 on 2024-12-31 (yfinance) / derived standalone BVPS Rs 488.1 ((Capital 892 + Reserves 434,514 cr) / 892 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q4FY25,NIM,3.0,"SBI Q4FY25 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q4FY25,GNPA,1.82,"SBI Q4FY25 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q4FY25,NNPA,0.47,"SBI Q4FY25 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q4FY25,CASA,39.97,"SBI Q4FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q4FY25 quarter end (domestic)"
 SBI,SBIN.NS,Q4FY25,ROE,,
-SBI,SBIN.NS,Q4FY25,Credit_growth,,
-SBI,SBIN.NS,Q4FY25,Cost_to_income,,
-SBI,SBIN.NS,Q4FY25,PB,,
-SBI,SBIN.NS,Q1FY26,NIM,,
-SBI,SBIN.NS,Q1FY26,GNPA,,
-SBI,SBIN.NS,Q1FY26,NNPA,,
-SBI,SBIN.NS,Q1FY26,CASA,,
-SBI,SBIN.NS,Q1FY26,ROE,,
-SBI,SBIN.NS,Q1FY26,Credit_growth,,
-SBI,SBIN.NS,Q1FY26,Cost_to_income,,
-SBI,SBIN.NS,Q1FY26,PB,,
-SBI,SBIN.NS,Q2FY26,NIM,,
-SBI,SBIN.NS,Q2FY26,GNPA,,
-SBI,SBIN.NS,Q2FY26,NNPA,,
-SBI,SBIN.NS,Q2FY26,CASA,,
+SBI,SBIN.NS,Q4FY25,Credit_growth,12.0,"SBI Q4FY25 analyst presentation, Balance Sheet slide: Gross Advances 4,220,703 vs 3,767,535 cr, computed"
+SBI,SBIN.NS,Q4FY25,Cost_to_income,53.29,"SBI Q4FY25 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q4FY25,PB,1.56,"Close Rs 771.5 on 2025-03-28 (yfinance) / derived standalone BVPS Rs 494.6 ((Capital 892 + Reserves 440,270 cr) / 892 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q1FY26,NIM,2.9,"SBI Q1FY26 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q1FY26,GNPA,1.83,"SBI Q1FY26 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q1FY26,NNPA,0.47,"SBI Q1FY26 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q1FY26,CASA,39.36,"SBI Q1FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q1FY26 quarter end (domestic)"
+SBI,SBIN.NS,Q1FY26,ROE,19.7,"SBI Q1FY26 analyst presentation, Financial Performance slide: ROE (annualised), quarter as printed"
+SBI,SBIN.NS,Q1FY26,Credit_growth,11.6,"SBI Q1FY26 analyst presentation, Balance Sheet slide: Gross Advances 4,254,516 vs 3,812,087 cr, computed"
+SBI,SBIN.NS,Q1FY26,Cost_to_income,47.71,"SBI Q1FY26 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q1FY26,PB,1.56,"Close Rs 820.3 on 2025-06-30 (yfinance) / derived standalone BVPS Rs 527.1 ((Capital 892 + Reserves 469,302 cr) / 892 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q2FY26,NIM,2.97,"SBI Q2FY26 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q2FY26,GNPA,1.73,"SBI Q2FY26 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q2FY26,NNPA,0.42,"SBI Q2FY26 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q2FY26,CASA,39.63,"SBI Q2FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q2FY26 quarter end (domestic)"
 SBI,SBIN.NS,Q2FY26,ROE,,
-SBI,SBIN.NS,Q2FY26,Credit_growth,,
-SBI,SBIN.NS,Q2FY26,Cost_to_income,,
-SBI,SBIN.NS,Q2FY26,PB,,
-SBI,SBIN.NS,Q3FY26,NIM,,
-SBI,SBIN.NS,Q3FY26,GNPA,,
-SBI,SBIN.NS,Q3FY26,NNPA,,
-SBI,SBIN.NS,Q3FY26,CASA,,
+SBI,SBIN.NS,Q2FY26,Credit_growth,12.7,"SBI Q2FY26 analyst presentation, Balance Sheet slide: Gross Advances 4,419,674 vs 3,920,719 cr, computed"
+SBI,SBIN.NS,Q2FY26,Cost_to_income,49.28,"SBI Q2FY26 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q2FY26,PB,1.55,"Close Rs 872.5 on 2025-09-30 (yfinance) / derived standalone BVPS Rs 561.3 ((Capital 923 + Reserves 517,136 cr) / 923 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q3FY26,NIM,2.99,"SBI Q3FY26 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q3FY26,GNPA,1.57,"SBI Q3FY26 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q3FY26,NNPA,0.39,"SBI Q3FY26 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q3FY26,CASA,39.13,"SBI Q3FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q3FY26 quarter end (domestic)"
 SBI,SBIN.NS,Q3FY26,ROE,,
-SBI,SBIN.NS,Q3FY26,Credit_growth,,
-SBI,SBIN.NS,Q3FY26,Cost_to_income,,
-SBI,SBIN.NS,Q3FY26,PB,,
-SBI,SBIN.NS,Q4FY26,NIM,,
-SBI,SBIN.NS,Q4FY26,GNPA,,
-SBI,SBIN.NS,Q4FY26,NNPA,,
-SBI,SBIN.NS,Q4FY26,CASA,,
+SBI,SBIN.NS,Q3FY26,Credit_growth,15.1,"SBI Q3FY26 analyst presentation, Balance Sheet slide: Gross Advances 4,683,508 vs 4,067,752 cr, computed"
+SBI,SBIN.NS,Q3FY26,Cost_to_income,48.29,"SBI Q3FY26 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q3FY26,PB,1.68,"Close Rs 982.2 on 2025-12-31 (yfinance) / derived standalone BVPS Rs 585.1 ((Capital 923 + Reserves 539,097 cr) / 923 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q4FY26,NIM,2.81,"SBI Q4FY26 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q4FY26,GNPA,1.49,"SBI Q4FY26 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q4FY26,NNPA,0.39,"SBI Q4FY26 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q4FY26,CASA,39.46,"SBI Q4FY26 analyst presentation, Balance Sheet slide: CASA ratio at Q4FY26 quarter end (domestic)"
 SBI,SBIN.NS,Q4FY26,ROE,,
-SBI,SBIN.NS,Q4FY26,Credit_growth,,
-SBI,SBIN.NS,Q4FY26,Cost_to_income,,
-SBI,SBIN.NS,Q4FY26,PB,,
-SBI,SBIN.NS,Q1FY27,NIM,,
-SBI,SBIN.NS,Q1FY27,GNPA,,
-SBI,SBIN.NS,Q1FY27,NNPA,,
-SBI,SBIN.NS,Q1FY27,CASA,,
-SBI,SBIN.NS,Q1FY27,ROE,,
-SBI,SBIN.NS,Q1FY27,Credit_growth,,
-SBI,SBIN.NS,Q1FY27,Cost_to_income,,
-SBI,SBIN.NS,Q1FY27,PB,,
-SBI,SBIN.NS,Q2FY27,NIM,,
-SBI,SBIN.NS,Q2FY27,GNPA,,
-SBI,SBIN.NS,Q2FY27,NNPA,,
-SBI,SBIN.NS,Q2FY27,CASA,,
+SBI,SBIN.NS,Q4FY26,Credit_growth,16.9,"SBI Q4FY26 analyst presentation, Balance Sheet slide: Gross Advances 4,932,627 vs 4,220,703 cr, computed"
+SBI,SBIN.NS,Q4FY26,Cost_to_income,55.09,"SBI Q4FY26 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q4FY26,PB,1.66,"Close Rs 979.4 on 2026-03-30 (yfinance) / derived standalone BVPS Rs 589.9 ((Capital 923 + Reserves 543,519 cr) / 923 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q1FY27,NIM,2.86,"SBI Q1FY27 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q1FY27,GNPA,1.47,"SBI Q1FY27 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q1FY27,NNPA,0.38,"SBI Q1FY27 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q1FY27,CASA,39.24,"SBI Q1FY27 analyst presentation, Balance Sheet slide: CASA ratio at Q1FY27 quarter end (domestic)"
+SBI,SBIN.NS,Q1FY27,ROE,17.87,"SBI Q1FY27 analyst presentation, Financial Performance slide: ROE (annualised), quarter as printed"
+SBI,SBIN.NS,Q1FY27,Credit_growth,18.6,"SBI Q1FY27 analyst presentation, Balance Sheet slide: Gross Advances 5,047,222 vs 4,254,516 cr, computed"
+SBI,SBIN.NS,Q1FY27,Cost_to_income,46.71,"SBI Q1FY27 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q1FY27,PB,1.67,"Close Rs 1026.9 on 2026-06-30 (yfinance) / derived standalone BVPS Rs 614.1 ((Capital 923 + Reserves 565,908 cr) / 923 cr shares, SBI Solo balance sheet)"
+SBI,SBIN.NS,Q2FY27,NIM,2.94,"SBI Q2FY27 analyst presentation, Financial Performance slide: NIM (Whole Bank), quarter"
+SBI,SBIN.NS,Q2FY27,GNPA,1.39,"SBI Q2FY27 analyst presentation, Asset Quality: Gross NPA ratio, period end"
+SBI,SBIN.NS,Q2FY27,NNPA,0.36,"SBI Q2FY27 analyst presentation, Asset Quality: Net NPA ratio, period end"
+SBI,SBIN.NS,Q2FY27,CASA,38.32,"SBI Q2FY27 analyst presentation, Balance Sheet slide: CASA ratio at Q2FY27 quarter end (domestic)"
 SBI,SBIN.NS,Q2FY27,ROE,,
-SBI,SBIN.NS,Q2FY27,Credit_growth,,
-SBI,SBIN.NS,Q2FY27,Cost_to_income,,
-SBI,SBIN.NS,Q2FY27,PB,,
+SBI,SBIN.NS,Q2FY27,Credit_growth,17.8,"SBI Q2FY27 analyst presentation, Balance Sheet slide: Gross Advances 5,208,344 vs 4,419,674 cr, computed"
+SBI,SBIN.NS,Q2FY27,Cost_to_income,49.82,"SBI Q2FY27 analyst presentation, Financial Performance slide: Cost to Income ratio, quarter"
+SBI,SBIN.NS,Q2FY27,PB,1.48,"Close Rs 959.5 on 2026-09-30 (yfinance) / derived standalone BVPS Rs 649.6 ((Capital 923 + Reserves 598,663 cr) / 923 cr shares, SBI Solo balance sheet)"
 IndusInd Bank,INDUSINDBK.NS,Q1FY25,NIM,,
 IndusInd Bank,INDUSINDBK.NS,Q1FY25,GNPA,,
 IndusInd Bank,INDUSINDBK.NS,Q1FY25,NNPA,,
