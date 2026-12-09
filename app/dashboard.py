@@ -14,6 +14,10 @@ LABELS = {"NIM": "Net interest margin (%)", "GNPA": "Gross NPA (%)", "NNPA": "Ne
           "Credit_growth": "Credit growth, YoY (%)", "Cost_to_income": "Cost-to-income (%)",
           "PB": "Price / Book (x)"}
 LOWER_IS_BETTER = {"GNPA", "NNPA", "Cost_to_income"}
+FINDINGS = Path(__file__).resolve().parent.parent / "findings.md"
+COLORS = {"Axis Bank": "#0072B2", "Bandhan Bank": "#E69F00", "Federal Bank": "#009E73",
+          "HDFC Bank": "#56B4E9", "ICICI Bank": "#D55E00", "IndusInd Bank": "#CC79A7",
+          "Kotak Mahindra Bank": "#F0E442", "SBI": "#999999"}
 
 
 @st.cache_data
@@ -34,7 +38,7 @@ st.sidebar.header("Filters")
 quarter = st.sidebar.selectbox("Quarter", QUARTERS, index=len(QUARTERS) - 1)
 chosen = st.sidebar.multiselect("Banks", banks, default=banks)
 
-tab1, tab2, tab3 = st.tabs(["Scorecard", "Trends", "Valuation"])
+tab1, tab2, tab3, tab4 = st.tabs(["Scorecard", "Trends", "Valuation", "Findings"])
 
 with tab1:
     st.subheader(f"Scorecard, {quarter}")
@@ -45,14 +49,15 @@ with tab1:
     num = {c: st.column_config.NumberColumn(format="%.2f") for c in cols[2:]}
     st.dataframe(q.sort_values("place")[cols].set_index("place"), width="stretch", column_config=num)
     st.caption("Place = equal-weight average rank over 7 operating metrics (P/B excluded), 1 = best. "
-                              "The average rank is always computed against all 8 banks; the place column re-sorts "
+               "The average rank is always computed against all 8 banks; the place column re-sorts "
                "when you filter. A bank with a blank metric is ranked on the rest "
                "(SBI ROE is not published quarterly).")
 
 with tab2:
     metric = st.selectbox("Metric", list(LABELS), format_func=LABELS.get)
     t = df[df.bank.isin(chosen)].sort_values("quarter")
-    fig = px.line(t, x="quarter", y=metric, color="bank", markers=True, labels={metric: LABELS[metric]})
+    fig = px.line(t, x="quarter", y=metric, color="bank", markers=True,
+                  color_discrete_map=COLORS, labels={metric: LABELS[metric]})
     fig.update_layout(legend_title_text="", height=480)
     st.plotly_chart(fig, width="stretch")
     st.caption("Lower is better." if metric in LOWER_IS_BETTER else "Higher is better." if metric != "PB" else "")
@@ -62,8 +67,15 @@ with tab2:
 with tab3:
     st.subheader(f"P/B vs ROE, {quarter}")
     q = df[(df.quarter == quarter) & df.bank.isin(chosen)].dropna(subset=["ROE", "PB"])
-    fig = px.scatter(q, x="ROE", y="PB", text="bank", labels={"ROE": LABELS["ROE"], "PB": LABELS["PB"]})
-    fig.update_traces(textposition="top center", marker_size=12)
-    fig.update_layout(height=480)
+    fig = px.scatter(q, x="ROE", y="PB", color="bank", color_discrete_map=COLORS,
+                     labels={"ROE": LABELS["ROE"], "PB": LABELS["PB"]})
+    fig.update_traces(marker_size=14)
+    fig.update_layout(legend_title_text="", height=480)
     st.plotly_chart(fig, width="stretch")
     st.caption("Banks with no published quarterly ROE (SBI in most quarters) are left off this chart.")
+
+with tab4:
+    if FINDINGS.exists():
+        st.markdown(FINDINGS.read_text(encoding="utf-8"))
+    else:
+        st.info("findings.md not found.")
